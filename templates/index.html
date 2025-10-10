@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Currículo — Júlia Lika Ishikawa</title>
+  <style>
+    :root{
+      --accent:#1363DF;
+      --muted:#6b7280;
+      --bg:#f4f6fb;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.6);
+      --maxw: 980px;
+      --radius:14px;
+      --gap:18px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#111827;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg, #f7f9ff 0%, var(--bg) 100%);
+      padding:32px;
+      display:flex;
+      justify-content:center;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:var(--gap);
+      align-items:start;
+    }
+
+    /* SIDEBAR */
+    .card {
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:0 6px 18px rgba(16,24,40,0.06);
+    }
+    .photo{
+      width:100%;
+      height:160px;
+      border-radius:10px;
+      background: linear-gradient(135deg,var(--accent), #6c8cff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:26px;
+      letter-spacing:0.6px;
+      margin-bottom:14px;
+    }
+    .name{
+      font-size:20px;
+      font-weight:700;
+      margin-bottom:6px;
+    }
+    .muted{color:var(--muted); font-size:13px}
+    .contact{ margin-top:14px; display:flex; flex-direction:column; gap:8px; font-size:14px }
+    .pill{ display:inline-block; background:var(--glass); padding:6px 10px; border-radius:999px; font-size:13px; color:var(--muted) }
+
+    .section-title{
+      margin-top:18px;
+      margin-bottom:10px;
+      font-size:13px;
+      color:var(--muted);
+      text-transform:uppercase;
+      letter-spacing:0.9px;
+    }
+
+    /* MAIN */
+    main{
+      min-height:100%;
+    }
+    header.main-head{
+      display:flex;
+      gap:14px;
+      align-items:flex-start;
+      margin-bottom:10px;
+    }
+    .headline{
+      display:flex;
+      flex-direction:column;
+    }
+    .headline h1{ margin:0; font-size:24px; }
+    .headline p{ margin:6px 0 0 0; color:var(--muted); font-size:14px }
+
+    .card + .card { margin-top: var(--gap); }
+
+    .item{
+      margin-bottom:12px;
+    }
+    .item h3{ margin:0; font-size:15px; }
+    .meta{ color:var(--muted); font-size:13px; margin-top:4px }
+    .bullets{ margin:8px 0 0 0; padding-left:18px; color:#111827 }
+    .bullets li{ margin-bottom:6px; font-size:14px; line-height:1.4 }
+
+    .skills { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px }
+    .skill { background:#f1f5f9; padding:8px 10px; border-radius:8px; font-size:13px; color:#0f172a }
+
+    footer{ margin-top:18px; color:var(--muted); font-size:13px }
+
+    /* Responsivity */
+    @media (max-width:880px){
+      .wrap{ grid-template-columns: 1fr; padding-bottom:20px; }
+      .photo{ height:120px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- SIDEBAR -->
+    <aside class="card" aria-labelledby="profile-name">
+      <div class="photo" role="img" aria-label="Avatar">
+        JL
+      </div>
+
+      <div id="profile-name" class="name">Júlia Lika Ishikawa</div>
+      <div class="muted">Engenharia de Software • IA & Machine Learning</div>
+
+      <div class="section-title">Contato</div>
+      <div class="contact">
+        <div><strong>Email:</strong> <a href="mailto:julialika05@gmail.com">julialika05@gmail.com</a></div>
+        <div><strong>Telefone:</strong> (11) 94161-0436</div>
+        <div><strong>Local:</strong> São Paulo, SP</div>
+        <div style="margin-top:6px">
+          <a class="pill" href="https://www.linkedin.com/in/julia-lika-ishikawa" target="_blank" rel="noopener">LinkedIn</a>
+          <span style="width:8px;display:inline-block"></span>
+          <a class="pill" href="https://github.com/julia-lika" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <div class="section-title">Objetivo</div>
+      <div class="muted">Estágio em Tecnologia / Engenharia, Data Science e áreas correlatas.</div>
+
+      <div class="section-title">Formação</div>
+      <div class="item">
+        <h3>INTELI — Instituto de Tecnologia e Liderança</h3>
+        <div class="meta">Engenharia da Computação (PBL) — Jan 2024 — Dez 2027</div>
+      </div>
+
+      <div class="section-title">Idiomas</div>
+      <div class="item">
+        <div><strong>Inglês:</strong> Avançado (C1 — TOEFL 2022)</div>
+      </div>
+
+      <div class="section-title">Skills</div>
+      <div class="skills">
+        <!-- principais -->
+        <span class="skill">Python</span>
+        <span class="skill">SQL</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">FastAPI</span>
+        <span class="skill">Flask</span>
+        <span class="skill">React</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">STM32 / Embedded</span>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+      <div class="card">
+        <header class="main-head">
+          <div class="headline">
+            <h1>Resumo</h1>
+            <p>Estudante de Engenharia da Computação no INTELI com experiência prática em automação, modelagem preditiva e desenvolvimento web. Vencedora em competições acadêmicas, bolsista em programas internacionais e com histórico de colaboração em projetos com empresas como IBM e Meta.</p>
+          </div>
+        </header>
+
+        <div class="section-title">Experiência Profissional</div>
+
+        <div class="item">
+          <h3>Summer Job — Multi Assets, Rio Bravo Investimentos</h3>
+          <div class="meta">Jan 2025</div>
+          <ul class="bullets">
+            <li>Automatizei processos de gerenciamento de fundos com Python.</li>
+            <li>Modelei e otimizei consultas SQL para bancos de dados financeiros.</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Extracurriculares & Atividades</div>
+
+        <div class="item">
+          <h3>Equipe Thunderatz — Escola Politécnica da USP</h3>
+          <div class="meta">Out 2024 — Presente</div>
+          <ul class="bullets">
+            <li>Contribuí para o 1º lugar nas competições National Cup 2025 e RoboCore Experience 2025.</li>
+            <li>Desenvolvimento de sistemas embarcados (STM32), visão computacional e controle.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Diretoria de Tecnologia — INTELI Gamelab</h3>
+          <div class="meta">2024 — Presente</div>
+          <ul class="bullets">
+            <li>Coordenei projetos web do portfólio do clube e criei bots para automação de processos.</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Programas & Bolsas</div>
+
+        <div class="item">
+          <h3>EXPLO Pre-College Program — AI + Machine Learning (Boston, MA)</h3>
+          <div class="meta">Jun 2022 — Ago 2022 (bolsa integral)</div>
+          <ul class="bullets">
+            <li>Estudo de CNNs, perceptrons e deep learning; apresentação de projeto de visão computacional.</li>
+            <li>Debates sobre ética em IA e pesquisas aplicadas.</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Pesquisas</div>
+        <div class="item">
+          <h3>PLN e IA — Iniciação Científica</h3>
+          <div class="meta">Mar 2025 — Presente</div>
+          <ul class="bullets">
+            <li>Pesquisa sobre automação da análise de normativos organizacionais com IA e metamodelos.</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Projetos Relevantes</div>
+
+        <div class="item">
+          <h3>Automação — Hospital de Clínicas da UNICAMP (Núcleo Farmácia)</h3>
+          <div class="meta">Fev 2025 — Abr 2025</div>
+          <ul class="bullets">
+            <li>Sistema integrado a braço mecânico para separação de medicamentos; comunicação via WebSocket.</li>
+            <li>Desenvolvimento full-stack com foco em integração em tempo real.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Modelos Preditivos — IBM</h3>
+          <div class="meta">Ago 2024 — Out 2024</div>
+          <ul class="bullets">
+            <li>Solução com IA e dashboard em Streamlit para previsão de eventos em partidas de futebol.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <h3>Jogo/Gamificação — Meta (Facebook Inc.)</h3>
+          <div class="meta">Fev 2024 — Abr 2024</div>
+          <ul class="bullets">
+            <li>Desenvolvimento de gamificação do processo de contratação de fornecedores.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
